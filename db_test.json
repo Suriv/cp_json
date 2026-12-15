@@ -579,37 +579,14 @@
       "min_load": "No",
       "high_fee": "No",
       "month_fee": "No",
-      "overcrowding": "0,90 €",
+      "overcrowding": "0,90 €, 20 € > 60 min",
       "r_point": "1,00 €",
       "ob": "",
       "tariff": [
-        {
-          "id": "gic-vinculado-3-7",
-          "category": "Vinculado",
-          "power": 3.7,
-          "cost": "0,45 €"
-        },
-        {
-          "id": "gic-convencional-7-4",
-          "category": "Convencional",
-          "power": 7.4,
-          "cost": "0,45 €"
-        },
-        {
-          "id": "gic-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,45 €",
-          "r_point": "0,83 €"
-        },
-        {
-          "id": "gic-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,45 €",
-          "overcrowding": "20 € > 60 min",
-          "r_point": "0,83 €"
-        }
+        { "power": 3.7, "category": "Vinculado", "cost": "0,45 €" },
+        { "power": 7.4, "category": "Convencional", "cost": "0,45 €" },
+        { "power": 22, "category": "Semi Rápida", "cost": "0,45 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,45 €" }
       ]
     },
     {
@@ -628,48 +605,14 @@
       "month_fee": "No",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "Cliente: 10% de descuento: 0,32 €",
+      "ob": "Cliente: 10% de descuento",
       "tariff": [
-        {
-          "id": "iberdrola-vinculado-3-7",
-          "category": "Vinculado",
-          "power": 3.7,
-          "cost": "0,35 €"
-        },
-        {
-          "id": "iberdrola-convencional-7-4",
-          "category": "Convencional",
-          "power": 7.4,
-          "cost": "0,35 €"
-        },
-        {
-          "id": "iberdrola-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,39 €",
-          "ob": "Cliente: 10% de descuento: 0,35 €"
-        },
-        {
-          "id": "iberdrola-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,45 €",
-          "ob": "Cliente: 10% de descuento: 0,41 €"
-        },
-        {
-          "id": "iberdrola-ultra-rapida-200",
-          "category": "Ultra Rápida",
-          "power": 200,
-          "cost": "0,54 €",
-          "ob": "Cliente: 10% de descuento: 0,49 €"
-        },
-        {
-          "id": "iberdrola-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,69 €",
-          "ob": "Cliente: 10% de descuento: 0,62 €"
-        }
+        { "power": 3.7, "category": "Vinculado", "cost": "0,35 €" },
+        { "power": 7.4, "category": "Convencional", "cost": "0,35 €" },
+        { "power": 22, "category": "Semi Rápida", "cost": "0,39 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,45 €" },
+        { "power": 200, "category": "Ultra Rápida", "cost": "0,54 €" },
+        { "power": 350, "category": "Ultra Rápida", "cost": "0,69 €" }
       ]
     },
     {
@@ -681,7 +624,7 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
@@ -689,17 +632,10 @@
       "overcrowding": "No",
       "r_point": "No",
       "ob": "",
-      "tariff": [
-        {
-          "id": "ionity-direct-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,65 €"
-        }
-      ]
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,66 €" }]
     },
     {
-      "cpo": "Ionity Passport",
+      "cpo": "Ionity App",
       "type": "Publica",
       "app": {
         "name": "Ionity",
@@ -707,25 +643,18 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
       "month_fee": "No",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "Pago mensual de 5,99 € con una permanencia de un mes: https://ionity.eu/en/network/access-and-payment > Seleccionar España",
-      "tariff": [
-        {
-          "id": "ionity-passport-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,46 €"
-        }
-      ]
+      "ob": " https://www.ionity.eu/es/suscripciones > España",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,62 €" }]
     },
     {
-      "cpo": "Ionity Passport Power",
+      "cpo": "Ionity Motion",
       "type": "Publica",
       "app": {
         "name": "Ionity",
@@ -733,22 +662,34 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
       "month_fee": "No",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "Pago mensual de 11,99 € con una permanencia de un mes: https://ionity.eu/en/network/access-and-payment > Seleccionar España",
-      "tariff": [
-        {
-          "id": "ionity-passport-power-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,45 €"
-        }
-      ]
+      "ob": "Pago mensual de 5,99 € con una permanencia de un mes: https://www.ionity.eu/es/suscripciones > España",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,47 €" }]
+    },
+    {
+      "cpo": "Ionity Power",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "No",
+      "overcrowding": "No",
+      "r_point": "No",
+      "ob": "Pago mensual de 11,99 € con una permanencia de un mes: https://www.ionity.eu/es/suscripciones > España",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,37 €" }]
     },
     {
       "cpo": "Ionity - Audi",
@@ -759,74 +700,15 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
-      "month_fee": "18,00 €",
-      "overcrowding": "No",
+      "month_fee": "11,99 €",
+      "overcrowding": "Penalización por bloqueo después de 60 minutos (6:00 - 22:00) --0,10 € / minutos",
       "r_point": "No",
-      "ob": "",
-      "tariff": [
-        {
-          "id": "ionity-audi-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,31 €"
-        }
-      ]
-    },
-    {
-      "cpo": "Ionity - Porsche",
-      "type": "Publica",
-      "app": {
-        "name": "Ionity",
-        "url": "https://ionity.eu/en/where-and-how.html"
-      },
-      "location": {
-        "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
-      },
-      "min_load": "No",
-      "high_fee": "No",
-      "month_fee": "14,91 €",
-      "overcrowding": "No",
-      "r_point": "No",
-      "ob": "",
-      "tariff": [
-        {
-          "id": "ionity-porsche-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,33 €"
-        }
-      ]
-    },
-    {
-      "cpo": "Ionity - Daimler Benz",
-      "type": "Publica",
-      "app": {
-        "name": "Ionity",
-        "url": "https://ionity.eu/en/where-and-how.html"
-      },
-      "location": {
-        "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
-      },
-      "min_load": "No",
-      "high_fee": "No",
-      "month_fee": "18,00 €",
-      "overcrowding": "No",
-      "r_point": "No",
-      "ob": "",
-      "tariff": [
-        {
-          "id": "ionity-daimler-benz-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,29 €"
-        }
-      ]
+      "ob": "https://www.audi.es/es/electromovilidad/carga/carga-publica/",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,38 €" }]
     },
     {
       "cpo": "Ionity - BMW",
@@ -837,22 +719,73 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
-      "month_fee": "13,00 €",
+      "month_fee": "4,99 €",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "",
-      "tariff": [
-        {
-          "id": "ionity-bmw-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,34 €"
-        }
-      ]
+      "ob": "https://bmw-public-charging.com/web/es/bmw-es/tariffs",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,45 €" }]
+    },
+    {
+      "cpo": "Ionity - Cupra",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "17,99 €",
+      "overcrowding": "No",
+      "r_point": "No",
+      "ob": "https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,38 €" }]
+    },
+
+    {
+      "cpo": "Ionity - Ford",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "11,99 €",
+      "overcrowding": "No",
+      "r_point": "No",
+      "ob": "https://www.ford.es/hibridos-electricos/carga/carga-publica",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,39 €" }]
+    },
+    {
+      "cpo": "Ionity - Genesis",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "11,99 €",
+      "overcrowding": "No",
+      "r_point": "No",
+      "ob": "https://www.genesis.com/content/dam/genesis-web-eu/site/document/uk/charging/Genesis_Charge_Pass_IONITY_pricing_EN.pdf",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,26 €" }]
     },
     {
       "cpo": "Ionity - Hyundai",
@@ -863,25 +796,24 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
-      "month_fee": "13,00 €",
+      "month_fee": "9,99 €",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "Durante 12 meses recibirás descuentos en todos los puntos de carga de IONITY, Existen dos modalidades, Flex y Easy https://chargemyhyundai.com/web/hyundai-es/tariffs",
+      "ob": "Durante 12 meses recibirás descuentos en todos los puntos de carga de IONITY, Existen dos modalidades, Flex y Easy https://chargemyhyundai.com/web/hyundai-es/tariffs, un descuento del 30%",
       "tariff": [
         {
-          "id": "ionity-hyundai-ultra-rapida-350",
-          "category": "Ultra Rápida",
           "power": 350,
-          "cost": "0,29 €"
+          "category": "Ultra Rápida",
+          "cost": "0,46 €"
         }
       ]
     },
     {
-      "cpo": "Ionity - Nissan",
+      "cpo": "Ionity - Kia",
       "type": "Publica",
       "app": {
         "name": "Ionity",
@@ -889,32 +821,18 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
-      "month_fee": "5,00 €",
+      "month_fee": "9,99 €",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "Cuando salga el Nissan Ariya en Europa",
-      "tariff": [
-        {
-          "id": "ionity-nissan-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,55 €"
-        },
-        {
-          "id": "ionity-nissan-ultra-rapida-350-2",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,30 €",
-          "month_fee": "13,00 €"
-        }
-      ]
+      "ob": "https://kiacharge.com/web/es/kia-es/tariffs, un descuento del 30%",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,42 €" }]
     },
     {
-      "cpo": "Ionity - PASSPORT",
+      "cpo": "Ionity - Mercedes Benz",
       "type": "Publica",
       "app": {
         "name": "Ionity",
@@ -922,22 +840,91 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
-      "month_fee": "18,00 €",
+      "month_fee": "9,90 €",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "RESTO usuarios otras marcas que no han llegado a un acuerdo",
-      "tariff": [
-        {
-          "id": "ionity-passport-ultra-rapida-350-2",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,35 €"
-        }
-      ]
+      "ob": "https://eu.charge.mercedes-benz.com/web/es/mb-es/tariffs",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,38 €" }]
+    },
+    {
+      "cpo": "Ionity - Mini",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "4,99 €",
+      "overcrowding": "No",
+      "r_point": "No",
+      "ob": "https://mini-charging.com/web/es/mini-es/tariffs",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,45 €" }]
+    },
+    {
+      "cpo": "Ionity - Porsche",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "16,99 €",
+      "overcrowding": "Tasas de bloqueo por minuto solo después de 360 min de carga de AC¹ y 60 min de carga de DC, 0,20 €",
+      "r_point": "No",
+      "ob": "https://ask.porsche.com/international/charging-service-price-list/?q=&tab=charging-service-plus",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,39 €" }]
+    },
+    {
+      "cpo": "Ionity - Skoda",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "11,99 €",
+      "overcrowding": "> 60 min, 0,10 € / min",
+      "r_point": "No",
+      "ob": "https://www.skoda-auto.com/emobility/public-charging",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,41 €" }]
+    },
+    {
+      "cpo": "Ionity - Smart",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "4,95 €",
+      "overcrowding": "No",
+      "r_point": "No",
+      "ob": "https://smart.charge-at-street.com/web/es/smart-es",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,41 €" }]
     },
     {
       "cpo": "Ionity - Volvo",
@@ -948,74 +935,40 @@
       },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
-      },
-      "min_load": "No",
-      "high_fee": "No",
-      "month_fee": "0,00 €",
-      "overcrowding": "No",
-      "r_point": "No",
-      "ob": "Durante los primeros 12 meses de propiedad del coche.",
-      "tariff": [
-        {
-          "id": "ionity-volvo-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,35 €"
-        }
-      ]
-    },
-    {
-      "cpo": "Ionity - We Charge Go",
-      "type": "Publica",
-      "app": {
-        "name": "Ionity",
-        "url": "https://ionity.eu/en/where-and-how.html"
-      },
-      "location": {
-        "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
-      },
-      "min_load": "No",
-      "high_fee": "No",
-      "month_fee": "0,00 €",
-      "overcrowding": "No",
-      "r_point": "No",
-      "ob": "0 €/mes para modelos ID. con capacidad de carga ultrarrápida, 7,49 €/mes para modelos ID. sin capacidad de carga ultrarrápida https://www.volkswagen.es/es/electricos-hibridos/carga/we-charge.html",
-      "tariff": [
-        {
-          "id": "ionity-we-charge-go-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,55 €"
-        }
-      ]
-    },
-    {
-      "cpo": "Ionity - We Charge Plus",
-      "type": "Publica",
-      "app": {
-        "name": "Ionity",
-        "url": "https://ionity.eu/en/where-and-how.html"
-      },
-      "location": {
-        "loc": "Ámbito nacional",
-        "url": "https://www.electromaps.com/cpo/290-ionity-gmbh"
+        "url": "https://www.ionity.eu/es/red"
       },
       "min_load": "No",
       "high_fee": "No",
       "month_fee": "9,99 €",
       "overcrowding": "No",
       "r_point": "No",
-      "ob": "9,99 €/mes para modelos ID. con capacidad de carga ultrarrápida. 17,49 €/mes para modelos ID. sin capacidad de carga ultrarrápida https://www.volkswagen.es/es/electricos-hibridos/carga/we-charge.html",
+      "ob": "https://volvocar-public-charging.com/web/es/volvo-es/tariffs, un descuento del 30%",
       "tariff": [
         {
-          "id": "ionity-we-charge-plus-ultra-rapida-350",
-          "category": "Ultra Rápida",
           "power": 350,
-          "cost": "0,30 €"
+          "category": "Ultra Rápida",
+          "cost": "0,46 €"
         }
       ]
+    },
+    {
+      "cpo": "Ionity - VW",
+      "type": "Publica",
+      "app": {
+        "name": "Ionity",
+        "url": "https://ionity.eu/en/where-and-how.html"
+      },
+      "location": {
+        "loc": "Ámbito nacional",
+        "url": "https://www.ionity.eu/es/red"
+      },
+      "min_load": "No",
+      "high_fee": "No",
+      "month_fee": "11,99 €",
+      "overcrowding": "> 60 min, 0,10 € / min",
+      "r_point": "No",
+      "ob": "https://www.volkswagen.es/es/electricos-hibridos/carga-autonomia/we-charge.html",
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,38 €" }]
     },
     {
       "cpo": "Moeve",
@@ -1023,20 +976,26 @@
       "app": { "name": "Cepsa Gow", "url": "https://uqr.to/cepsagowapp" },
       "location": {
         "loc": "Ámbito nacional",
-        "url": "https://cercadeti.cepsa.es/puntos-recarga-electrica"
+        "url": "https://www.moeve.es/es/particular/movilidad-electrica/recarga-electrica/tarifas-y-suscripciones"
       },
       "min_load": "No",
       "high_fee": "No",
-      "month_fee": "No",
+      "month_fee": "1,99 €",
       "overcrowding": "",
       "r_point": "No",
       "ob": "",
-      "tariff": [{ "category": "Ultra Rápida", "power": 150, "cost": "0,60 €" }]
+      "tariff": [
+        { "power": 150, "category": "Ultra Rápida", "cost": "0,48 €" },
+        { "power": 350, "category": "Ultra Rápida", "cost": "0,48 €" }
+      ]
     },
     {
-      "cpo": "Plenoil",
+      "cpo": "Plenergy",
       "type": "Privada",
-      "app": { "name": "Plenoil", "url": "https://plenoil.es/app-plenoil/" },
+      "app": {
+        "name": "plenergy",
+        "url": "https://plenergy.es/app-plenergy/"
+      },
       "location": {
         "loc": "Ámbito nacional",
         "url": "https://plenoil.es/nuestras-gasolineras/"
@@ -1045,16 +1004,9 @@
       "high_fee": "0,00 €",
       "month_fee": "No",
       "overcrowding": "0",
-      "r_point": "?",
+      "r_point": "No",
       "ob": "",
-      "tariff": [
-        {
-          "id": "plenoil-semi-rapida-50",
-          "category": "Semi Rápida",
-          "power": 50,
-          "cost": "0,40 €"
-        }
-      ]
+      "tariff": [{ "power": 50, "category": "Semi Rápida", "cost": "0,30 €" }]
     },
     {
       "cpo": "Porsche",
@@ -1069,29 +1021,14 @@
       },
       "min_load": "0,00 €",
       "high_fee": "0,00 €",
-      "month_fee": "No",
+      "month_fee": "16,99 €",
       "overcrowding": "0",
-      "r_point": "?",
+      "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "porsche-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,39 €"
-        },
-        {
-          "id": "porsche-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,39 €"
-        },
-        {
-          "id": "porsche-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,39 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,24 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,44 €" },
+        { "power": 350, "category": "Ultra Rápida", "cost": "0,39 €" }
       ]
     },
     {
@@ -1106,16 +1043,9 @@
       "high_fee": "0,00 €",
       "month_fee": "No",
       "overcrowding": "0",
-      "r_point": "?",
+      "r_point": "No",
       "ob": "",
-      "tariff": [
-        {
-          "id": "porwego-ultra-rapida-150",
-          "category": "Ultra Rápida",
-          "power": 150,
-          "cost": "0,49 €"
-        }
-      ]
+      "tariff": [{ "category": "Ultra Rápida", "power": 150, "cost": "0,49 €" }]
     },
     {
       "cpo": "Power-dot",
@@ -1129,27 +1059,12 @@
       "high_fee": "0,00 €",
       "month_fee": "No",
       "overcrowding": "0",
-      "r_point": "?",
+      "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "power-dot-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,43 €"
-        },
-        {
-          "id": "power-dot-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,52 €"
-        },
-        {
-          "id": "power-dot-ultra-rapida-180",
-          "category": "Ultra Rápida",
-          "power": 180,
-          "cost": "0,59 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,43 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,52 €" },
+        { "power": 180, "category": "Ultra Rápida", "cost": "0,59 €" }
       ]
     },
     {
@@ -1164,21 +1079,11 @@
       "high_fee": "No",
       "month_fee": "No",
       "overcrowding": "",
-      "r_point": "?",
+      "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "remo-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,45 €"
-        },
-        {
-          "id": "remo-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,45 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,45 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,45 €" }
       ]
     },
     {
@@ -1192,47 +1097,18 @@
         "loc": "Ámbito nacional",
         "url": "https://www.electromaps.com/cpo/262-ibil-gestor-de-carga-de-ve-sa"
       },
-      "min_load": "2,42 €",
+      "min_load": "Según PDR",
       "high_fee": "No",
       "month_fee": "No",
       "overcrowding": "1,82 €/min",
-      "r_point": "?",
+      "r_point": "SI, hasta 15 minutos",
       "ob": "",
       "tariff": [
-        {
-          "id": "repsol-vinculado-3-7",
-          "category": "Vinculado",
-          "power": 3.7,
-          "cost": "0,35 €",
-          "overcrowding": "1,82 €"
-        },
-        {
-          "id": "repsol-convencional-7-4",
-          "category": "Convencional",
-          "power": 7.4,
-          "cost": "0,35 €",
-          "r_point": "SI, hasta 15 minutos"
-        },
-        {
-          "id": "repsol-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,35 €"
-        },
-        {
-          "id": "repsol-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,47 €",
-          "min_load": "3,63 €"
-        },
-        {
-          "id": "repsol-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,54 €",
-          "min_load": "9,68 €"
-        }
+        { "power": 3.7, "category": "Vinculado", "cost": "0,35 €" },
+        { "power": 7.4, "category": "Convencional", "cost": "0,35 €" },
+        { "power": 22, "category": "Semi Rápida", "cost": "0,35 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,47 €" },
+        { "power": 350, "category": "Ultra Rápida", "cost": "0,54 €" }
       ]
     },
     {
@@ -1250,16 +1126,9 @@
       "high_fee": "No",
       "month_fee": "No",
       "overcrowding": "1,82 €/min",
-      "r_point": "?",
+      "r_point": "No",
       "ob": "",
-      "tariff": [
-        {
-          "id": "repsol-mercadona-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,25 €"
-        }
-      ]
+      "tariff": [{ "power": 22, "category": "Semi Rápida", "cost": "0,25 €" }]
     },
     {
       "cpo": "Telepark",
@@ -1279,24 +1148,9 @@
       "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "telepark-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,50 €"
-        },
-        {
-          "id": "telepark-rapida-60",
-          "category": "Rápida",
-          "power": 60,
-          "cost": "0,50 €"
-        },
-        {
-          "id": "telepark-ultra-rapida-240",
-          "category": "Ultra Rápida",
-          "power": 240,
-          "cost": "0,50 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,50 €" },
+        { "power": 60, "category": "Rápida", "cost": "0,50 €" },
+        { "power": 240, "category": "Ultra Rápida", "cost": "0,50 €" }
       ]
     },
     {
@@ -1316,14 +1170,7 @@
       "overcrowding": "No",
       "r_point": "No",
       "ob": "Red Destination charging",
-      "tariff": [
-        {
-          "id": "tesla-dc-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,00 €"
-        }
-      ]
+      "tariff": [{ "power": 22, "category": "Semi Rápida", "cost": "0,00 €" }]
     },
     {
       "cpo": "Tesla",
@@ -1342,14 +1189,7 @@
       "overcrowding": "1 €/min",
       "r_point": "No",
       "ob": "00:00 - 23:59: 0,36 € a 0,45 €/kWh Uso exclusivo a propietarios de la marca para determinados SuC para propietarios de Tesla o resto con AFILIACION de 9,99 €/mes (no anual) o un anual por 100 €. Varia segun cargador y horario.",
-      "tariff": [
-        {
-          "id": "tesla-ultra-rapida-250",
-          "category": "Ultra Rápida",
-          "power": 250,
-          "cost": "0,36 €"
-        }
-      ]
+      "tariff": [{ "power": 250, "category": "Ultra Rápida", "cost": "0,36 €" }]
     },
     {
       "cpo": "Tesla Propietarios",
@@ -1368,14 +1208,7 @@
       "overcrowding": "1 €/min",
       "r_point": "No",
       "ob": "00:00 - 23:59: 0,36 € a 0,45 €/kWh Uso exclusivo a propietarios de la marca para determinados SuC para propietarios de Tesla o resto con AFILIACION de 9,99 €/mes (no anual) o un anual por 100 €. Varia segun cargador y horario.",
-      "tariff": [
-        {
-          "id": "tesla-propietarios-ultra-rapida-250",
-          "category": "Ultra Rápida",
-          "power": 250,
-          "cost": "0,45 €"
-        }
-      ]
+      "tariff": [{ "category": "Ultra Rápida", "power": 250, "cost": "0,45 €" }]
     },
     {
       "cpo": "Tesla Free SuC",
@@ -1394,14 +1227,7 @@
       "overcrowding": "0,4/0,8 €/min",
       "r_point": "No",
       "ob": "",
-      "tariff": [
-        {
-          "id": "tesla-free-suc-ultra-rapida-250",
-          "category": "Ultra Rápida",
-          "power": 250,
-          "cost": "0,00 €"
-        }
-      ]
+      "tariff": [{ "power": 250, "category": "Ultra Rápida", "cost": "0,00 €" }]
     },
     {
       "cpo": "Total Energies",
@@ -1418,24 +1244,9 @@
       "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "total-energies-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,24 €"
-        },
-        {
-          "id": "total-energies-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,43 €"
-        },
-        {
-          "id": "total-energies-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,53 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,24 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,43 €" },
+        { "power": 350, "category": "Ultra Rápida", "cost": "0,53 €" }
       ]
     },
     {
@@ -1456,28 +1267,9 @@
       "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "urbener-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,20 €",
-          "location": {
-            "loc": "Madrid",
-            "url": "https://es.chargemap.com/networks/urbener"
-          }
-        },
-        {
-          "id": "urbener-convencional-11",
-          "category": "Convencional",
-          "power": 11,
-          "cost": "0,30 €"
-        },
-        {
-          "id": "urbener-semi-rapida-22-2",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,30 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,20 €" },
+        { "power": 11, "category": "Convencional", "cost": "0,30 €" },
+        { "power": 22, "category": "Semi Rápida", "cost": "0,30 €" }
       ]
     },
     {
@@ -1495,42 +1287,11 @@
       "r_point": "No",
       "ob": "",
       "tariff": [
-        {
-          "id": "wenea-convencional-7-4",
-          "category": "Convencional",
-          "power": 7.4,
-          "cost": "0,38 €"
-        },
-        {
-          "id": "wenea-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,38 €",
-          "ob": "(de 7.4 a 43kW): 0,38 €/kWh"
-        },
-        {
-          "id": "wenea-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,42 €",
-          "ob": "hasta 50kW"
-        },
-        {
-          "id": "wenea-rapida-100",
-          "category": "Rápida",
-          "power": 100,
-          "cost": "0,56 €",
-          "app": { "name": "Wenea", "url": "https://wenea.com/precios/" },
-          "ob": "de 51 a 100kW"
-        },
-        {
-          "id": "wenea-ultra-rapida-200",
-          "category": "Ultra Rápida",
-          "power": 200,
-          "cost": "0,59 €",
-          "app": { "name": "Wenea", "url": "https://wenea.com/precios/" },
-          "ob": "hasta 200kW"
-        }
+        { "power": 7.4, "category": "Convencional", "cost": "0,38 €" },
+        { "power": 22, "category": "Semi Rápida", "cost": "0,38 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,42 €" },
+        { "power": 100, "category": "Rápida", "cost": "0,56 €" },
+        { "power": 200, "category": "Ultra Rápida", "cost": "0,59 €" }
       ]
     },
     {
@@ -1548,31 +1309,10 @@
       "r_point": "No",
       "ob": "Nissan 50% de descuento https://www.zunder.com/descuento-50-nissan-easycharger-como-activarlo/",
       "tariff": [
-        {
-          "id": "zunder-semi-rapida-22",
-          "category": "Semi Rápida",
-          "power": 22,
-          "cost": "0,42 €",
-          "overcrowding": "0,5 - 2 €/min"
-        },
-        {
-          "id": "zunder-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,55 €"
-        },
-        {
-          "id": "zunder-rapida-100",
-          "category": "Rápida",
-          "power": 100,
-          "cost": "0,55 €"
-        },
-        {
-          "id": "zunder-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,55 €"
-        }
+        { "power": 22, "category": "Semi Rápida", "cost": "0,42 €" },
+        { "power": 50, "category": "Rápida", "cost": "0,55 €" },
+        { "power": 100, "category": "Rápida", "cost": "0,55 €" },
+        { "power": 350, "category": "Ultra Rápida", "cost": "0,55 €" }
       ]
     },
     {
@@ -1589,14 +1329,7 @@
       "overcrowding": "0,5 €/min, Tarifa estacionamiento: Si la demanda de la ubicación está al 50%, el coste de estacionamiento será de 1 € el minuto. Si la ubicación tiene una demanda del 100%, el coste minuto será de 2 €.",
       "r_point": "No",
       "ob": "La tarifa mensual de 4,99 euros",
-      "tariff": [
-        {
-          "id": "zunder-suscripcion-rapida-rapida-50",
-          "category": "Rápida",
-          "power": 50,
-          "cost": "0,39 €"
-        }
-      ]
+      "tariff": [{ "power": 50, "category": "Rápida", "cost": "0,39 €" }]
     },
     {
       "cpo": "Zunder -- Suscripción Ultra Rápida",
@@ -1612,14 +1345,7 @@
       "overcrowding": "0,5 €/min, Tarifa estacionamiento: Si la demanda de la ubicación está al 50%, el coste de estacionamiento será de 1 € el minuto. Si la ubicación tiene una demanda del 100%, el coste minuto será de 2 €.",
       "r_point": "No",
       "ob": "La tarifa mensual de 4,99 euros",
-      "tariff": [
-        {
-          "id": "zunder-suscripcion-ultra-rapida-ultra-rapida-350",
-          "category": "Ultra Rápida",
-          "power": 350,
-          "cost": "0,45 €"
-        }
-      ]
+      "tariff": [{ "power": 350, "category": "Ultra Rápida", "cost": "0,45 €" }]
     }
   ]
 }
