@@ -1,5 +1,5 @@
 {
-  "year": "2026",
+  "year": "2027",
   "Enero": [
     {
       "cpo": "Acciona Recarga",
@@ -35350,6 +35350,97 @@
       },
       "ob": "La tarifa mensual de 4,99 euros",
       "type": "Publica"
+    }
+  ],
+
+  "_comment_operator_draft": [
+    {
+      "cpo_temp": [
+        {
+          "cpo": "GALP",
+          "category": "N/A",
+          "power": 0,
+          "cost": "N/A",
+          "min_load": "N/A",
+          "high_fee": "N/A",
+          "month_fee": "N/A",
+          "overcrowding": "N/A",
+          "r_point": "N/A",
+          "location": {
+            "loc": "Ámbito nacional",
+            "url": "https://stations.go-electra.com/"
+          },
+          "app": {
+            "name": "Mundo Galp",
+            "url": "https://mundogalp.galp.com/"
+          },
+          "ob": "GALP Movilidad electrica",
+          "type": "Publica"
+        },
+        {
+          "cpo": "Qwello",
+          "category": "Convencional",
+          "power": 11,
+          "cost": "N/A",
+          "min_load": "No",
+          "high_fee": "No",
+          "month_fee": "No",
+          "overcrowding": "No",
+          "r_point": "No",
+          "location": {
+            "loc": "Ámbito nacional",
+            "url": "https://stations.go-electra.com/"
+          },
+          "app": {
+            "name": "Qwello",
+            "url": "https://qwello.es/es"
+          },
+          "ob": "",
+          "type": "Publica"
+        },
+        {
+          "cpo": "Qwello",
+          "category": "Semi Rápida",
+          "power": 22,
+          "cost": "N/A",
+          "min_load": "No",
+          "high_fee": "No",
+          "month_fee": "No",
+          "overcrowding": "No",
+          "r_point": "No",
+          "location": {
+            "loc": "Ámbito nacional",
+            "url": "https://stations.go-electra.com/"
+          },
+          "app": {
+            "name": "Qwello",
+            "url": "https://qwello.es/es"
+          },
+          "ob": "",
+          "type": "Publica"
+        },
+        {
+          "cpo": "Shell",
+          "category": "N/A",
+          "power": 0,
+          "cost": "N/A",
+          "min_load": "N/A",
+          "high_fee": "N/A",
+          "month_fee": "N/A",
+          "overcrowding": "N/A",
+          "r_point": "N/A",
+          "location": {
+            "loc": "Ámbito nacional",
+            "url": "N/A"
+          },
+          "app": {
+            "name": "N/A",
+            "url": "N/A"
+          },
+          "ob": "N/A",
+          "type": "Publica"
+        }
+      ]
     }
   ]
 }
